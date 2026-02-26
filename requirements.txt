@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+torchaudio
+transformers
+librosa
+scikit-learn
+soundfile
+python-multipart
+numpy
