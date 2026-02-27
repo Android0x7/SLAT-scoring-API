@@ -1,10 +1,25 @@
-fastapi
-uvicorn
-torch
-torchaudio
-transformers
-librosa
-scikit-learn
-soundfile
-python-multipart
-numpy
+# =========================
+# FastAPI Server
+# =========================
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# =========================
+# ML / Deep Learning
+# =========================
+torch==2.2.2
+transformers==4.39.3
+scikit-learn==1.4.2
+numpy==1.26.4
+
+# =========================
+# Audio Processing
+# =========================
+librosa==0.10.1
+soundfile==0.12.1
+praat-parselmouth==0.4.3
+
+# =========================
+# Utilities
+# =========================
+python-multipart==0.0.9
